@@ -3,3 +3,5 @@
 *.csv
 *.zip
 *.pdf
+*.json
+__pycache__/
