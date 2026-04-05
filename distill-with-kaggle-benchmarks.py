@@ -23,8 +23,10 @@ so the model can write+run code to solve math problems.
 import os
 os.environ["RENDER_SUBRUNS"] = "False"  # Speed up large evaluations
 
+import concurrent.futures
 import glob
 import json
+import logging
 import multiprocessing as mp
 import re
 import time
@@ -107,14 +109,14 @@ SYSTEM_INSTRUCTION = (
 
 COLLECTED_TRACES = []
 
-# Conservative defaults for notebook runs. Sonnet can take a while on harder items,
-# and kbench's joblib timeout will fail the whole batch if a row runs too long.
+# Conservative defaults for notebook runs.
 N_JOBS = 1
 ROW_TIMEOUT_SECONDS = 900
 MAX_TURNS = 6
 CODE_TIMEOUT_SECONDS = 45
 PROBLEM_TIMEOUT_SECONDS = 180
-MAX_NEW_PROBLEMS_PER_RUN = 200
+LLM_CALL_TIMEOUT_SECONDS = 120  # Wall-clock cap per llm.prompt() call
+MAX_NEW_PROBLEMS_PER_RUN = 300
 
 RESUME_GLOB_PATTERNS = [
     "/kaggle/input/**/distill_traces.json",
@@ -248,6 +250,16 @@ def execute_code_with_timeout(code: str, timeout_seconds: int = CODE_TIMEOUT_SEC
     return stdout
 
 
+def _llm_prompt_with_timeout(llm, prompt: str, timeout: int = LLM_CALL_TIMEOUT_SECONDS) -> str:
+    """Call llm.prompt() with a real wall-clock timeout using a thread."""
+    with concurrent.futures.ThreadPoolExecutor(max_workers=1) as executor:
+        future = executor.submit(llm.prompt, prompt)
+        try:
+            return future.result(timeout=timeout)
+        except concurrent.futures.TimeoutError:
+            raise TimeoutError(f"llm.prompt() did not return within {timeout}s")
+
+
 @kbench.task(store_task=False)
 def solve_math_problem(llm, problem: str, answer: str) -> bool:
     """
@@ -271,10 +283,11 @@ def solve_math_problem(llm, problem: str, answer: str) -> bool:
         "Show your reasoning, then give the final integer answer in \\boxed{}."
     )
 
-    with kbench.chats.new(f"solve_{hash(problem) % 10000}"):
+    try:
+      with kbench.chats.new(f"solve_{hash(problem) % 10000}"):
         # Set system context
         kbench.user.send(f"[System] {SYSTEM_INSTRUCTION}")
-        first_response = llm.prompt(user_prompt)
+        first_response = _llm_prompt_with_timeout(llm, user_prompt)
 
         messages_trace.append({"role": "user", "content": user_prompt})
         messages_trace.append({"role": "assistant", "content": first_response})
@@ -321,7 +334,7 @@ def solve_math_problem(llm, problem: str, answer: str) -> bool:
                     feedback += "Confirm the final answer in \\boxed{}."
 
                 messages_trace.append({"role": "user", "content": feedback})
-                current_response = llm.prompt(feedback)
+                current_response = _llm_prompt_with_timeout(llm, feedback)
                 messages_trace.append({"role": "assistant", "content": current_response})
 
                 # Check the new response for answer
@@ -332,9 +345,12 @@ def solve_math_problem(llm, problem: str, answer: str) -> bool:
                 # No code found — ask model to write code
                 nudge = "Please write Python code to solve this problem, then give the answer in \\boxed{}."
                 messages_trace.append({"role": "user", "content": nudge})
-                current_response = llm.prompt(nudge)
+                current_response = _llm_prompt_with_timeout(llm, nudge)
                 messages_trace.append({"role": "assistant", "content": current_response})
                 predicted_answer = scan_for_answer(current_response)
+    except Exception as exc:
+        logging.warning(f"Problem failed ({type(exc).__name__}): {problem_preview}... — skipping.")
+        predicted_answer = None
 
     elapsed = time.time() - start_time
     expected = int(answer)
