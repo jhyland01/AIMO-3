@@ -559,3 +559,6 @@ With access to a cluster (assume 8-64 H100s for 10 days), the strategy changes d
 
 1. As of 2/4/26 the gemma4 family of models have been released. These should be explored as a drop in for gpt-oss. They are smaller models, with 256k context. If they perform well or at least close to gpt-oss-120b then they could be a good option as we will have more time and compute available to run more iterations and achieve a better concensus.
 
+2. Is there value in included some kind of injected prompt if after a certain number of tokens there has been no tool use? "I notice you haven't used any tools in a while, considering constructing the problem in python or using python to check your working."
+
+3. https://github.com/ai-dynamo/flextensor

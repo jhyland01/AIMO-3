@@ -396,7 +396,7 @@ def math_distillation_benchmark(llm, df: pd.DataFrame) -> tuple[float, float]:
     global COLLECTED_TRACES
     COLLECTED_TRACES = dedupe_traces_by_problem(load_existing_traces())
 
-    completed_problems = {trace["problem"] for trace in COLLECTED_TRACES if trace.get("problem")}
+    completed_problems = {trace["problem"] for trace in COLLECTED_TRACES if trace.get("problem") and trace.get("correct")}
     pending_df = df[~df["problem"].isin(completed_problems)].reset_index(drop=True)
     if MAX_NEW_PROBLEMS_PER_RUN is not None:
         pending_df = pending_df.head(MAX_NEW_PROBLEMS_PER_RUN).reset_index(drop=True)
