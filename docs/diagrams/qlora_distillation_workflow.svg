@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" width="1160" height="460">
+  <defs>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.0" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#EA580C"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1158" height="458" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="32.0" y="34.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A">AIMO-3 — Knowledge Distillation, Harmony QLoRA &amp; Streaming Merge</text>
+  <text x="32.0" y="56.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#64748B">Code-Augmented Teacher Distillation  ·  4-Bit Unsloth QLoRA SFT  ·  Constant-RAM CPU Shard Merge to HuggingFace &amp; Kaggle</text>
+  <rect x="32.0" y="96.0" width="244.0" height="294.0" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="44.0" y="112.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">1. Trace Distillation</text>
+  <rect x="211.0" y="102.0" width="55.0" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="238.5" y="112.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#475569">kbench</text>
+  <rect x="48.0" y="136.0" width="212.0" height="60.0" rx="8" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="154.0" y="157.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">MATH Level-5 Set</text>
+  <text x="154.0" y="178.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">Integers ∈ [0, 99999]</text>
+  <line x1="154.0" y1="196.0" x2="154.0" y2="218.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="48.0" y="222.0" width="212.0" height="62.0" rx="8" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="154.0" y="244.3" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Teacher + Python</text>
+  <text x="154.0" y="266.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">Gemini 2.5 · ≤ 6 Code Turns</text>
+  <line x1="154.0" y1="284.0" x2="154.0" y2="306.0" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+  <rect x="48.0" y="310.0" width="212.0" height="60.0" rx="8" fill="#EEF2F6" stroke="#475569" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="154.0" y="331.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">distill_traces.json</text>
+  <text x="154.0" y="352.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">~350 Verified JSON Traces</text>
+  <rect x="312.0" y="96.0" width="254.0" height="294.0" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="324.0" y="112.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">2. Filter &amp; Format</text>
+  <rect x="494.5" y="102.0" width="61.5" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="525.2" y="112.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#475569">Harmony</text>
+  <rect x="328.0" y="136.0" width="222.0" height="60.0" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="439.0" y="157.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#431407">Quality Filtering</text>
+  <text x="439.0" y="178.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">Correct Only · 1–20 Tool Calls</text>
+  <line x1="439.0" y1="196.0" x2="439.0" y2="218.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="328.0" y="222.0" width="222.0" height="62.0" rx="8" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="439.0" y="244.3" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Code Verification</text>
+  <text x="439.0" y="266.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">Subprocess Exec · 60s Cap</text>
+  <line x1="439.0" y1="284.0" x2="439.0" y2="306.0" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+  <rect x="328.0" y="310.0" width="222.0" height="60.0" rx="8" fill="#EEF2F6" stroke="#475569" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="439.0" y="331.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Harmony Schema</text>
+  <text x="439.0" y="352.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">analysis · python · final</text>
+  <rect x="602.0" y="96.0" width="254.0" height="294.0" rx="12" fill="#FAF5FF" stroke="#7C3AED" stroke-width="1.4"/>
+  <text x="614.0" y="112.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#6D28D9">3. QLoRA Fine-Tuning</text>
+  <rect x="765.0" y="102.0" width="81.0" height="20" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="805.5" y="112.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#6D28D9">H100 ~65GB</text>
+  <rect x="618.0" y="136.0" width="222.0" height="60.0" rx="8" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="729.0" y="157.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">4-Bit GPT-OSS 120B</text>
+  <text x="729.0" y="178.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">Unsloth BnB · Max Len 8192</text>
+  <line x1="729.0" y1="196.0" x2="729.0" y2="218.0" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowPurple)"/>
+  <rect x="618.0" y="222.0" width="222.0" height="62.0" rx="8" fill="#F1E8FF" stroke="#7C3AED" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="729.0" y="244.3" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#2E1065">Unsloth QLoRA SFT</text>
+  <text x="729.0" y="266.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">r=16 · α=16 · qkvo + MLP</text>
+  <line x1="729.0" y1="284.0" x2="729.0" y2="306.0" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowPurple)"/>
+  <rect x="618.0" y="310.0" width="222.0" height="60.0" rx="8" fill="#F1E8FF" stroke="#7C3AED" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="729.0" y="331.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#2E1065">LoRA Adapter</text>
+  <text x="729.0" y="352.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">~500 MB Safetensors</text>
+  <rect x="892.0" y="96.0" width="236.0" height="294.0" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="904.0" y="112.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">4. Streaming Merge</text>
+  <rect x="1037.0" y="102.0" width="81.0" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1077.5" y="112.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#475569">CPU 5–10GB</text>
+  <rect x="908.0" y="136.0" width="204.0" height="62.0" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="1010.0" y="158.3" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#431407">Shard-by-Shard</text>
+  <text x="1010.0" y="180.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.399999999999999" font-weight="500" fill="#64748B">W + (α/r)·B@A (1 Shard/RAM)</text>
+  <line x1="1010.0" y1="198.0" x2="1010.0" y2="220.0" stroke="#EA580C" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowOrange)"/>
+  <rect x="908.0" y="224.0" width="204.0" height="60.0" rx="8" fill="#EEF2F6" stroke="#475569" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="1010.0" y="245.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">Stream → HF Hub</text>
+  <text x="1010.0" y="266.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.600000000000001" font-weight="500" fill="#64748B">Bypass 240GB Disk Limit</text>
+  <line x1="1010.0" y1="284.0" x2="1010.0" y2="306.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="908.0" y="310.0" width="204.0" height="60.0" rx="8" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="1010.0" y="331.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Merged Kaggle Model</text>
+  <text x="1010.0" y="352.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.399999999999999" font-weight="500" fill="#64748B">Served via vLLM FP8 KV</text>
+  <path d="M 260.0 340.0 L 286.5 340.0 Q 294.0 340.0 294.0 332.5 L 294.0 173.5 Q 294.0 166.0 301.5 166.0 L 325.0 166.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M 550.0 340.0 L 576.5 340.0 Q 584.0 340.0 584.0 332.5 L 584.0 260.5 Q 584.0 253.0 591.5 253.0 L 615.0 253.0" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowPurple)"/>
+  <path d="M 840.0 340.0 L 866.5 340.0 Q 874.0 340.0 874.0 332.5 L 874.0 174.5 Q 874.0 167.0 881.5 167.0 L 905.0 167.0" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowOrange)"/>
+  <rect x="32.0" y="418.0" width="12" height="12" rx="3" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="50.0" y="424.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Source / Deployed Model</text>
+  <rect x="198.3" y="418.0" width="12" height="12" rx="3" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="216.3" y="424.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Python Execution &amp; Verification</text>
+  <rect x="410.1" y="418.0" width="12" height="12" rx="3" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.3"/>
+  <text x="428.1" y="424.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Filtering / Streaming Merge</text>
+  <rect x="596.6" y="418.0" width="12" height="12" rx="3" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.3"/>
+  <text x="614.6" y="424.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">4-Bit Base Backbone</text>
+  <rect x="742.7" y="418.0" width="12" height="12" rx="3" fill="#F1E8FF" stroke="#7C3AED" stroke-width="1.3"/>
+  <text x="760.7" y="424.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">QLoRA Fine-Tuning</text>
+  <rect x="881.8" y="418.0" width="12" height="12" rx="3" fill="#EEF2F6" stroke="#475569" stroke-width="1.3"/>
+  <text x="899.8" y="424.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">JSON / Hub Artifacts</text>
+</svg>
